@@ -3,7 +3,7 @@ import React from 'react';
 import './Footer.css';
 import logo from "../../assets/logo.png";
 import { FaInstagram, FaFacebookF } from "react-icons/fa";
-
+import { Link } from "react-router-dom";
 const Footer = () => {
   return (
     <footer className="footer">
@@ -51,10 +51,10 @@ const Footer = () => {
           <h4 className="footer-heading">SHOP</h4>
 
           <ul className="footer-links">
-            <li><a href="#home">Home</a></li>
-            <li><a href="#about">About</a></li>
-            <li><a href="#shop">Shop</a></li>
-            <li><a href="#contact">Contact Us</a></li>
+            <li><Link to="/" >Home</Link></li>
+            <li><Link to="/about" >About</Link></li>
+            <li><Link to="/shop" >Shop</Link></li>
+            <li><Link to="/contact" >Contact Us</Link></li>
           </ul>
         </div>
 
@@ -72,7 +72,7 @@ const Footer = () => {
             </a>
 
             <a
-              href="#"
+              href="https://www.instagram.com/raftaar.co?igsh=dnNqNW5ic3h2MHpq&utm_source=qr"
               target="_blank"
               rel="noreferrer"
               aria-label="Instagram"
