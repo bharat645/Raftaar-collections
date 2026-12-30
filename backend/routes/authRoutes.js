@@ -13,13 +13,10 @@ const {
   getAllUsers
 } = require("../controllers/authcontroller");
 
-// Register API
 router.post("/register", registerUser);
 
-// Login API
 router.post("/login", loginUser);
 
-// Protected User Profile
 router.get("/profile", protect, async (req, res) => {
   try {
     const user = await User.findById(req.user.id).select("-password");
@@ -44,7 +41,6 @@ router.get("/profile", protect, async (req, res) => {
   }
 });
 
-// Admin Only Route
 router.get("/admin", protect, admin, (req, res) => {
   res.status(200).json({
     success: true,

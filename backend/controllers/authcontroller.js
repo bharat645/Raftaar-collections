@@ -2,7 +2,6 @@
 const User = require("../models/User");
 const bcrypt = require("bcryptjs");
 
-// REGISTER USER
 const registerUser = async (req, res) => {
   try {
     const { name, email, password } = req.body;
@@ -59,7 +58,6 @@ const registerUser = async (req, res) => {
 
 const jwt = require("jsonwebtoken");
 
-// LOGIN USER
 const loginUser = async (req, res) => {
   try {
     const { email, password } = req.body;
@@ -115,7 +113,6 @@ const loginUser = async (req, res) => {
   }
 };
 
-// GET ALL USERS (ADMIN)
 const getAllUsers = async (req, res) => {
   try {
     const users = await User.find()

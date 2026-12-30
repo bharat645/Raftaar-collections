@@ -256,7 +256,6 @@ const AdminPanel = () => {
     }
   };
 
-  // Edit Product
   const handleEdit = (product) => {
     const existingImages =
       product.images?.length > 0

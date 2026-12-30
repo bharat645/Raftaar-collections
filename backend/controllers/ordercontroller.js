@@ -119,8 +119,6 @@ const getOrderById = async (req, res) => {
   }
 };
 
-
-// GET ALL ORDERS (ADMIN)
 const getAllOrders = async (req, res) => {
   try {
     const orders = await Order.find()
@@ -141,7 +139,6 @@ const getAllOrders = async (req, res) => {
   }
 };
 
-// UPDATE ORDER STATUS (ADMIN)
 const updateOrderStatus = async (req, res) => {
   try {
     const { orderStatus } = req.body;
